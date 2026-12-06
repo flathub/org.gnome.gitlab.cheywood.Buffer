@@ -1,7 +1,7 @@
 {
     "id" : "org.gnome.gitlab.cheywood.Buffer",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "49",
+    "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",
     "sdk-extensions" : [
         "org.freedesktop.Sdk.Extension.rust-stable"
@@ -49,8 +49,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/cheywood/buffer.git",
-                    "commit": "e9a82e32837974b74251d83324183bdceb5dd9ed",
-                    "tag": "2026.1"
+                    "commit": "29b826fe83b1926f76f816b2c80bcc195bfe80ee",
+                    "tag": "2026.2"
                 },
                 "generated-sources.json",
                 {
